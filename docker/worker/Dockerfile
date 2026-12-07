@@ -1,4 +1,4 @@
-FROM authentik/server:2026.8.7
+FROM authentik/server:2026.11.0
 
 ARG POSTGRESQL_ADDON_HOST
 ARG POSTGRESQL_ADDON_DB
